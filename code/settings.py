@@ -20,7 +20,7 @@ WINDOW_HEIGHT = GAME_HEIGHT + PADDING * 2
 UPDATE_START_SPEED = 200
 MOVE_WAIT_TIME = 200
 ROTATE_WAIT_TIME = 200
-BLOCK_OFFSET = pygame.Vector2(COLUMNS // 2, 3)
+BLOCK_OFFSET = pygame.Vector2(COLUMNS // 2, -1)
 
 # Colors 
 YELLOW = '#f1e60d'
@@ -32,8 +32,6 @@ CYAN = '#6cc6d9'
 ORANGE = '#f07e13'
 GRAY = '#1C1C1C'
 LINE_COLOR = '#FFFFFF'
-WHITE = '#FFFFFF'
-LIGHT_GRAY = '#DCDCDC'
 
 # shapes
 TETROMINOS = {
@@ -43,7 +41,7 @@ TETROMINOS = {
 	'L': {'shape': [(0,0), (0,-1), (0,1), (1,1)], 'color': ORANGE},
 	'I': {'shape': [(0,0), (0,-1), (0,-2), (0,1)], 'color': CYAN},
 	'S': {'shape': [(0,0), (-1,0), (0,-1), (1,-1)], 'color': GREEN},
-	'Z': {'shape': [(0,0), (1,0), (0,-1), (-1,-1)], 'color': RED},
+	'Z': {'shape': [(0,0), (1,0), (0,-1), (-1,-1)], 'color': RED}
 }
 
 SCORE_DATA = {1: 40, 2: 100, 3: 300, 4: 1200}
