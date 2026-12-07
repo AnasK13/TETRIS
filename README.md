@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/35995029/README.md)
 <div align="center">
 
-<img src="assets.png" alt="Tetris banner" width="100%">
+<img src=assets/banner.png" alt="Tetris banner" width="100%">
 
 <br>
 
